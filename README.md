@@ -53,12 +53,6 @@ A pixel-art runner built with plain JavaScript and Canvas, available in four lan
 
 [Play](https://arriba-jump.jm.dev.br) · [Code](https://github.com/jonathanmesquita/arriba-jump)
 
-### [MFJ Marmitaria](https://mfj-marmitaria-gestao.captivatinglynx.chatgpt.site) — restaurant menu
-
-A mobile-friendly monthly menu for a family-run meal business in Brazil, connected to its kitchen’s availability, inventory and order management.
-
-[Browse the menu](https://mfj-marmitaria-gestao.captivatinglynx.chatgpt.site)
-
 ## Core skills
 
 | Area | Skills |
