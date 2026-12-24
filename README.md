@@ -1,11 +1,15 @@
 # Jonathan Mesquita
 
 <p align="center">
-  <img
-    src="./assets/profile/jonathan-dev.gif"
-    alt="Jonathan Mesquita — pixel art developer holding a blue laptop"
-    width="100%"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/the-debugger/The-Debugger-Dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/the-debugger/The-Debugger-Light.gif" />
+    <img
+      src="./assets/the-debugger/The-Debugger-Dark.gif"
+      alt="The Debugger — Jonathan Mesquita in a pixel art coding adventure"
+      width="100%"
+    />
+  </picture>
 </p>
 
 **IT support analyst moving into software development.**  
